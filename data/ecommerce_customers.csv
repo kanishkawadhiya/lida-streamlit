@@ -1,0 +1,501 @@
+CustomerID,Gender,Age,Annual_Income_k_,Spending_Score,Membership_Years,Purchase_Frequency,Preferred_Category,Last_Purchase_Amount_USD,Satisfaction_Score
+C1001,Male,34,48.8,44,6,High,Beauty,124.19,4
+C1002,Female,26,57.6,41,5,Low,Beauty,109.69,4
+C1003,Female,50,44.4,44,8,Medium,Sports & Outdoors,109.82,4
+C1004,Female,70,24.2,32,5,Medium,Apparel,66.97,3
+C1005,Male,37,19.4,7,5,Low,Apparel,41.62,2
+C1006,Male,30,53.5,43,2,Medium,Home & Kitchen,96.26,5
+C1007,Male,45,20.8,90,5,Medium,Home & Kitchen,134.0,4
+C1008,Female,65,18.4,95,5,High,Electronics,128.39,5
+C1009,Female,46,93.7,7,6,Low,Electronics,127.75,3
+C1010,Female,30,122.2,19,4,Medium,Beauty,231.13,4
+C1011,Male,63,50.7,41,4,Low,Home & Kitchen,133.72,2
+C1012,Female,52,50.1,52,4,Medium,Sports & Outdoors,85.44,4
+C1013,Female,23,73.0,28,4,Low,Sports & Outdoors,139.97,4
+C1014,Male,35,33.0,85,4,High,Home & Kitchen,137.84,5
+C1015,Male,68,127.2,27,8,Low,Electronics,291.02,4
+C1016,Male,22,54.6,55,4,High,Beauty,117.34,4
+C1017,Male,64,122.9,29,5,Low,Home & Kitchen,207.88,4
+C1018,Female,42,44.2,54,4,Medium,Home & Kitchen,136.53,5
+C1019,Male,19,33.7,31,4,Low,Electronics,83.19,3
+C1020,Male,27,15.4,14,6,Low,Sports & Outdoors,38.14,3
+C1021,Female,47,120.7,19,8,Medium,Electronics,221.75,2
+C1022,Male,67,25.3,24,6,Low,Beauty,88.35,2
+C1023,Male,62,19.9,78,7,High,Beauty,129.08,4
+C1024,Male,22,47.6,40,5,Low,Sports & Outdoors,109.87,2
+C1025,Male,50,102.3,91,8,High,Sports & Outdoors,228.61,4
+C1026,Female,18,61.9,46,5,High,Apparel,110.19,4
+C1027,Male,35,100.3,35,4,Low,Sports & Outdoors,209.93,4
+C1028,Female,49,85.0,90,7,High,Home & Kitchen,194.26,5
+C1029,Female,64,129.6,90,4,High,Apparel,216.65,5
+C1030,Male,66,28.4,76,5,High,Sports & Outdoors,127.85,4
+C1031,Female,28,128.7,21,8,Low,Electronics,222.7,3
+C1032,Male,38,31.1,88,5,High,Sports & Outdoors,100.79,3
+C1033,Male,43,104.1,16,8,Low,Beauty,174.08,2
+C1034,Female,42,46.8,52,7,Medium,Beauty,112.97,4
+C1035,Female,39,37.1,68,7,High,Electronics,136.2,2
+C1036,Female,44,33.6,67,4,High,Beauty,129.73,4
+C1037,Male,66,30.0,25,3,Low,Apparel,64.92,4
+C1038,Male,30,116.5,15,8,Low,Apparel,202.85,3
+C1039,Female,50,135.1,32,8,Low,Apparel,261.0,4
+C1040,Male,51,78.4,30,6,Medium,Apparel,150.84,3
+C1041,Male,58,65.5,56,6,Medium,Apparel,109.85,4
+C1042,Female,52,90.2,92,4,Medium,Beauty,253.31,5
+C1043,Male,18,50.4,45,4,Medium,Sports & Outdoors,118.53,2
+C1044,Female,38,38.3,33,6,Low,Home & Kitchen,68.24,3
+C1045,Male,65,34.2,29,3,Low,Beauty,99.35,4
+C1046,Female,23,135.1,73,3,High,Apparel,254.62,4
+C1047,Male,45,19.9,68,5,High,Home & Kitchen,64.34,4
+C1048,Female,34,18.7,73,4,High,Apparel,110.41,5
+C1049,Female,22,49.4,49,3,Low,Home & Kitchen,112.34,3
+C1050,Male,48,27.3,27,6,Low,Home & Kitchen,60.42,3
+C1051,Female,22,77.0,9,5,Medium,Home & Kitchen,129.57,1
+C1052,Female,55,17.0,69,4,High,Sports & Outdoors,98.33,4
+C1053,Female,20,106.0,72,7,High,Beauty,215.25,4
+C1054,Female,70,106.9,78,8,High,Beauty,232.11,5
+C1055,Female,40,37.2,75,3,High,Home & Kitchen,128.13,5
+C1056,Female,54,112.6,70,6,High,Apparel,228.98,4
+C1057,Male,70,140.8,72,5,High,Sports & Outdoors,310.08,5
+C1058,Male,54,82.6,22,5,Low,Home & Kitchen,167.64,4
+C1059,Male,27,25.1,73,3,Medium,Electronics,86.94,4
+C1060,Male,27,19.2,36,5,Medium,Beauty,84.48,5
+C1061,Male,36,127.8,91,6,High,Home & Kitchen,188.12,4
+C1062,Male,34,32.3,89,5,High,Electronics,130.02,5
+C1063,Female,38,29.6,17,5,Low,Apparel,64.46,5
+C1064,Male,31,56.1,59,3,Medium,Electronics,157.08,4
+C1065,Male,26,42.3,54,7,Low,Electronics,102.1,5
+C1066,Female,63,108.7,26,6,Low,Sports & Outdoors,198.59,3
+C1067,Male,18,53.1,52,3,Medium,Electronics,150.21,5
+C1068,Female,68,55.5,60,8,Low,Home & Kitchen,142.92,5
+C1069,Male,62,75.9,79,8,Medium,Electronics,223.76,4
+C1070,Female,30,112.5,26,5,Medium,Electronics,183.52,4
+C1071,Female,21,20.5,8,5,Low,Beauty,52.21,3
+C1072,Male,18,127.1,87,8,Medium,Sports & Outdoors,239.16,5
+C1073,Male,66,118.8,13,6,Low,Home & Kitchen,197.88,2
+C1074,Female,57,16.6,83,5,Medium,Sports & Outdoors,90.42,5
+C1075,Female,49,43.7,40,5,Low,Apparel,117.69,3
+C1076,Female,51,25.2,78,4,High,Beauty,105.59,5
+C1077,Female,45,15.3,73,4,High,Sports & Outdoors,84.9,5
+C1078,Male,48,31.3,9,6,Low,Sports & Outdoors,78.4,2
+C1079,Male,25,51.7,49,6,Low,Electronics,110.6,4
+C1080,Male,56,133.4,87,8,High,Apparel,313.56,4
+C1081,Female,43,24.6,89,6,High,Beauty,127.05,5
+C1082,Female,51,117.9,33,6,Low,Apparel,223.97,3
+C1083,Male,20,64.0,45,4,Medium,Beauty,142.33,3
+C1084,Male,67,31.0,76,8,High,Electronics,120.55,4
+C1085,Male,29,66.7,42,6,Low,Sports & Outdoors,166.49,2
+C1086,Male,18,23.4,31,2,Medium,Home & Kitchen,77.64,3
+C1087,Female,61,21.0,29,6,Low,Sports & Outdoors,73.47,4
+C1088,Female,22,37.1,66,6,Medium,Beauty,120.03,4
+C1089,Female,47,26.2,38,4,Low,Beauty,75.92,2
+C1090,Male,47,83.9,66,6,Medium,Home & Kitchen,147.86,4
+C1091,Male,34,30.8,67,3,High,Sports & Outdoors,86.47,5
+C1092,Female,65,58.1,40,6,Medium,Electronics,121.97,5
+C1093,Female,64,37.1,77,5,High,Sports & Outdoors,134.22,4
+C1094,Female,40,56.2,60,5,Low,Beauty,123.74,5
+C1095,Female,32,18.7,87,3,High,Apparel,134.18,4
+C1096,Female,54,27.9,78,6,High,Electronics,123.07,5
+C1097,Female,38,125.2,17,5,Low,Sports & Outdoors,214.61,2
+C1098,Male,31,39.0,27,3,Low,Electronics,87.15,1
+C1099,Male,19,46.6,46,6,Medium,Electronics,74.51,4
+C1100,Male,28,68.8,43,5,Medium,Home & Kitchen,170.93,3
+C1101,Male,68,79.0,19,7,Medium,Home & Kitchen,177.06,2
+C1102,Female,56,98.0,40,7,Low,Electronics,178.96,3
+C1103,Male,55,25.9,83,6,High,Beauty,142.03,5
+C1104,Female,51,41.7,42,6,Low,Electronics,126.24,4
+C1105,Female,55,36.5,69,3,High,Home & Kitchen,134.15,4
+C1106,Male,67,70.4,22,6,Low,Apparel,120.81,5
+C1107,Male,51,26.3,66,5,High,Electronics,95.46,4
+C1108,Female,35,71.7,67,3,High,Home & Kitchen,138.8,4
+C1109,Male,47,130.4,24,7,Low,Apparel,214.09,2
+C1110,Male,32,28.9,69,3,Medium,Apparel,126.83,5
+C1111,Male,44,79.2,36,6,Low,Electronics,167.45,4
+C1112,Male,68,66.9,48,8,High,Electronics,148.64,4
+C1113,Female,51,116.4,70,4,Medium,Sports & Outdoors,214.64,5
+C1114,Female,69,40.7,54,6,Medium,Apparel,111.33,3
+C1115,Female,55,82.3,81,8,High,Sports & Outdoors,203.66,4
+C1116,Female,50,94.3,40,7,Medium,Beauty,139.47,4
+C1117,Female,41,22.1,38,8,Low,Apparel,58.51,4
+C1118,Male,32,35.9,82,5,Medium,Electronics,164.49,4
+C1119,Female,47,22.7,18,6,Low,Home & Kitchen,47.11,3
+C1120,Female,59,122.1,94,8,Medium,Beauty,293.25,5
+C1121,Female,68,120.5,23,8,Low,Beauty,169.33,3
+C1122,Female,34,117.7,84,5,Medium,Apparel,232.54,3
+C1123,Male,22,85.1,11,8,Low,Home & Kitchen,114.3,3
+C1124,Male,46,110.8,26,6,Low,Electronics,176.77,4
+C1125,Male,21,32.0,71,1,High,Electronics,130.17,4
+C1126,Male,27,51.0,49,3,Medium,Electronics,118.03,4
+C1127,Female,34,97.5,10,6,Low,Beauty,178.65,4
+C1128,Female,27,42.0,53,5,Medium,Apparel,112.13,5
+C1129,Male,34,25.6,77,4,High,Electronics,134.93,3
+C1130,Female,37,60.0,41,6,Medium,Beauty,105.29,5
+C1131,Male,41,112.8,36,8,Low,Home & Kitchen,196.6,3
+C1132,Male,22,43.9,41,6,Medium,Sports & Outdoors,93.13,4
+C1133,Male,51,22.6,26,5,Low,Sports & Outdoors,74.91,4
+C1134,Male,23,30.9,82,1,High,Sports & Outdoors,108.57,4
+C1135,Female,70,63.9,53,5,High,Beauty,131.59,5
+C1136,Male,19,22.0,93,5,Medium,Electronics,98.69,4
+C1137,Female,30,36.1,38,6,Low,Apparel,102.77,5
+C1138,Female,60,79.8,75,4,High,Home & Kitchen,232.31,4
+C1139,Male,60,105.5,85,4,High,Electronics,240.97,5
+C1140,Female,65,25.9,90,5,High,Home & Kitchen,113.89,5
+C1141,Female,28,45.1,43,8,Medium,Sports & Outdoors,164.32,4
+C1142,Male,68,120.4,25,8,Low,Home & Kitchen,201.93,3
+C1143,Female,64,20.7,34,5,Low,Electronics,67.56,2
+C1144,Male,40,80.7,76,4,Medium,Home & Kitchen,200.82,4
+C1145,Male,33,55.1,55,4,Medium,Electronics,175.11,5
+C1146,Male,48,25.1,11,1,Low,Beauty,53.96,3
+C1147,Female,28,17.5,67,2,High,Beauty,85.04,5
+C1148,Female,33,20.7,78,5,High,Beauty,114.29,5
+C1149,Male,25,15.9,24,5,Low,Electronics,48.86,3
+C1150,Male,21,63.7,48,4,Medium,Sports & Outdoors,166.84,4
+C1151,Female,57,64.4,55,7,Medium,Home & Kitchen,119.74,3
+C1152,Male,21,19.3,80,5,High,Electronics,102.11,4
+C1153,Male,42,34.9,14,5,Medium,Sports & Outdoors,59.43,2
+C1154,Female,20,130.0,75,8,High,Beauty,243.7,3
+C1155,Female,49,139.1,95,6,High,Beauty,349.27,4
+C1156,Male,20,49.7,41,5,Medium,Sports & Outdoors,124.82,3
+C1157,Female,44,15.9,81,5,High,Apparel,98.02,4
+C1158,Female,46,79.8,86,5,High,Apparel,158.4,5
+C1159,Male,49,27.9,34,4,Low,Apparel,79.49,2
+C1160,Female,67,121.7,26,7,Low,Apparel,187.19,3
+C1161,Male,68,119.4,37,6,Medium,Beauty,230.01,3
+C1162,Female,36,67.2,56,5,Medium,Beauty,158.28,3
+C1163,Female,38,144.0,22,8,Low,Home & Kitchen,278.51,4
+C1164,Female,22,32.7,34,6,Low,Apparel,94.73,2
+C1165,Male,35,129.8,71,6,High,Apparel,272.36,4
+C1166,Female,45,51.6,49,5,Medium,Sports & Outdoors,97.52,4
+C1167,Male,59,34.0,17,7,Low,Sports & Outdoors,73.9,4
+C1168,Male,39,26.4,24,6,Low,Electronics,86.34,3
+C1169,Male,38,20.2,32,6,Low,Electronics,62.71,2
+C1170,Female,23,32.7,92,4,High,Beauty,132.96,5
+C1171,Female,18,61.9,50,7,Medium,Beauty,170.5,4
+C1172,Male,22,23.0,69,5,High,Electronics,89.25,4
+C1173,Female,58,38.7,27,8,Low,Home & Kitchen,85.6,2
+C1174,Male,29,96.3,69,8,High,Sports & Outdoors,205.43,2
+C1175,Female,43,19.5,39,6,Low,Electronics,63.13,4
+C1176,Male,63,142.4,14,7,Low,Sports & Outdoors,272.59,5
+C1177,Female,51,38.1,90,4,Medium,Electronics,110.32,5
+C1178,Male,66,21.5,93,5,High,Apparel,173.7,5
+C1179,Female,31,125.4,11,7,Low,Beauty,192.02,3
+C1180,Male,43,121.2,86,8,High,Sports & Outdoors,242.1,5
+C1181,Male,62,30.6,25,5,Low,Apparel,65.63,4
+C1182,Male,44,106.6,86,6,High,Sports & Outdoors,267.0,5
+C1183,Female,26,129.7,91,7,High,Apparel,317.63,4
+C1184,Female,43,15.7,80,4,High,Electronics,77.78,3
+C1185,Male,64,117.0,78,8,High,Sports & Outdoors,268.25,4
+C1186,Female,39,37.0,14,3,Low,Electronics,84.04,3
+C1187,Female,64,77.8,72,7,Medium,Electronics,124.68,4
+C1188,Female,47,72.8,6,3,Low,Electronics,132.81,2
+C1189,Female,60,41.0,51,7,Medium,Sports & Outdoors,96.82,5
+C1190,Male,65,87.0,9,8,Low,Electronics,125.8,1
+C1191,Male,34,93.1,11,7,Low,Home & Kitchen,166.74,2
+C1192,Female,43,20.5,7,5,Low,Home & Kitchen,36.77,2
+C1193,Female,53,34.4,40,7,Low,Electronics,122.92,5
+C1194,Female,18,99.1,20,6,Low,Apparel,105.6,3
+C1195,Male,25,75.5,9,6,Low,Electronics,148.54,2
+C1196,Male,66,72.5,94,7,High,Apparel,164.35,5
+C1197,Female,52,27.0,70,6,Medium,Sports & Outdoors,124.21,5
+C1198,Female,69,112.0,94,8,Medium,Home & Kitchen,352.74,4
+C1199,Female,32,15.5,68,7,High,Electronics,100.76,4
+C1200,Female,64,25.9,73,8,Medium,Electronics,102.96,5
+C1201,Female,39,90.5,75,6,High,Sports & Outdoors,184.96,5
+C1202,Male,31,108.8,75,6,Medium,Electronics,226.74,4
+C1203,Male,43,115.3,30,6,Low,Beauty,236.15,3
+C1204,Female,45,94.5,85,8,Medium,Apparel,259.31,4
+C1205,Female,40,68.8,41,3,Medium,Home & Kitchen,159.57,3
+C1206,Male,31,33.9,39,7,Low,Electronics,100.08,3
+C1207,Male,41,30.2,82,7,Medium,Electronics,113.56,5
+C1208,Female,19,76.2,81,7,High,Beauty,228.71,5
+C1209,Male,62,142.7,30,8,Low,Electronics,271.27,3
+C1210,Male,43,119.8,18,8,Low,Beauty,170.45,3
+C1211,Female,31,48.9,50,6,Medium,Beauty,96.22,4
+C1212,Female,68,46.8,58,8,Medium,Beauty,160.96,4
+C1213,Female,24,38.6,10,3,Low,Apparel,68.48,2
+C1214,Male,20,42.0,49,2,Low,Apparel,96.92,5
+C1215,Female,64,66.8,53,7,Medium,Electronics,176.19,4
+C1216,Male,40,123.0,35,7,Low,Electronics,265.8,3
+C1217,Male,63,106.1,82,5,High,Apparel,224.4,5
+C1218,Female,60,81.1,9,7,Low,Beauty,154.25,3
+C1219,Female,64,15.3,94,5,High,Sports & Outdoors,99.92,5
+C1220,Female,62,29.6,82,6,High,Apparel,113.6,5
+C1221,Female,35,144.0,80,7,High,Sports & Outdoors,227.74,5
+C1222,Female,55,30.5,87,6,High,Sports & Outdoors,139.58,5
+C1223,Male,52,54.1,52,4,High,Home & Kitchen,127.89,4
+C1224,Male,68,51.5,42,8,High,Beauty,99.07,4
+C1225,Male,32,102.0,67,8,High,Sports & Outdoors,237.06,5
+C1226,Male,42,25.0,31,8,Low,Sports & Outdoors,54.38,2
+C1227,Female,54,27.6,72,6,High,Apparel,99.15,4
+C1228,Male,45,35.5,86,8,High,Home & Kitchen,125.82,5
+C1229,Female,27,55.7,53,7,Medium,Home & Kitchen,105.22,4
+C1230,Female,56,120.0,15,3,Medium,Apparel,222.96,4
+C1231,Female,34,18.6,71,4,High,Beauty,85.42,5
+C1232,Female,56,19.2,81,5,High,Sports & Outdoors,106.05,4
+C1233,Female,39,23.5,5,7,Medium,Electronics,51.87,3
+C1234,Female,43,29.8,36,4,Low,Electronics,79.3,4
+C1235,Male,61,58.6,49,8,Low,Beauty,154.66,4
+C1236,Female,42,120.1,8,8,Low,Sports & Outdoors,203.66,2
+C1237,Male,34,20.3,83,5,High,Apparel,103.57,4
+C1238,Male,30,93.3,84,6,High,Electronics,223.5,4
+C1239,Female,37,97.6,85,4,Medium,Home & Kitchen,245.36,4
+C1240,Male,42,75.4,69,7,Medium,Home & Kitchen,162.17,4
+C1241,Female,21,34.9,73,6,High,Sports & Outdoors,149.87,4
+C1242,Female,27,115.0,70,7,High,Home & Kitchen,297.06,3
+C1243,Female,20,30.8,11,4,Low,Beauty,71.4,2
+C1244,Male,58,94.3,81,6,High,Apparel,200.32,4
+C1245,Male,62,82.6,78,6,Medium,Electronics,189.19,4
+C1246,Female,35,65.5,43,6,Medium,Home & Kitchen,116.9,3
+C1247,Male,64,62.9,56,6,Medium,Electronics,141.28,3
+C1248,Female,53,16.6,87,4,Medium,Apparel,98.55,5
+C1249,Female,64,127.8,91,8,High,Apparel,258.84,5
+C1250,Female,39,72.4,76,7,High,Sports & Outdoors,220.09,4
+C1251,Male,51,19.4,74,3,High,Beauty,81.7,4
+C1252,Male,64,100.5,8,7,Low,Apparel,137.42,1
+C1253,Female,25,80.5,19,6,Low,Beauty,181.88,3
+C1254,Male,57,31.7,8,7,Low,Sports & Outdoors,52.59,2
+C1255,Male,66,28.0,39,8,Low,Beauty,82.27,4
+C1256,Female,61,70.4,15,8,Low,Apparel,134.75,2
+C1257,Female,36,61.2,45,6,Low,Sports & Outdoors,83.5,5
+C1258,Female,59,42.5,60,8,Medium,Beauty,105.71,5
+C1259,Female,58,45.0,45,6,Medium,Apparel,109.76,4
+C1260,Male,54,104.1,84,8,High,Electronics,209.09,5
+C1261,Female,23,25.0,65,6,High,Apparel,86.41,4
+C1262,Female,69,142.6,67,6,High,Beauty,299.76,5
+C1263,Male,43,42.0,42,4,Medium,Sports & Outdoors,113.93,4
+C1264,Female,51,133.3,25,6,Medium,Sports & Outdoors,234.85,4
+C1265,Female,62,20.3,39,7,Low,Apparel,82.38,5
+C1266,Female,23,30.1,6,5,Medium,Apparel,58.0,4
+C1267,Female,54,119.3,15,8,Low,Electronics,223.57,5
+C1268,Female,50,102.7,24,7,Medium,Apparel,171.35,3
+C1269,Male,70,116.2,66,6,Medium,Electronics,266.01,4
+C1270,Male,39,128.5,91,7,High,Apparel,248.78,4
+C1271,Female,38,31.9,26,7,Medium,Home & Kitchen,76.38,3
+C1272,Female,23,36.3,14,3,Medium,Apparel,69.58,3
+C1273,Female,23,73.0,80,4,High,Beauty,204.36,4
+C1274,Female,65,58.9,41,7,High,Sports & Outdoors,122.65,5
+C1275,Female,21,67.8,42,5,Medium,Apparel,135.09,3
+C1276,Female,47,62.2,50,4,High,Beauty,179.83,5
+C1277,Female,28,20.6,39,3,Low,Beauty,62.18,2
+C1278,Female,47,78.0,32,6,Medium,Beauty,175.29,4
+C1279,Female,48,37.6,7,4,Low,Home & Kitchen,58.18,3
+C1280,Female,41,37.2,25,5,Medium,Apparel,71.7,3
+C1281,Female,26,99.5,17,6,Low,Apparel,185.42,5
+C1282,Male,20,15.6,66,3,Medium,Sports & Outdoors,97.39,4
+C1283,Male,68,35.4,32,7,Low,Home & Kitchen,98.0,4
+C1284,Male,48,67.9,41,4,Medium,Apparel,136.32,4
+C1285,Female,57,108.0,38,6,Low,Electronics,233.13,5
+C1286,Male,54,28.6,70,5,Medium,Sports & Outdoors,128.88,4
+C1287,Male,53,105.6,19,7,Low,Sports & Outdoors,167.89,1
+C1288,Female,41,24.6,36,5,Low,Electronics,86.05,3
+C1289,Male,48,20.5,75,7,High,Apparel,87.96,5
+C1290,Female,23,33.4,11,5,Low,Beauty,77.31,2
+C1291,Male,19,36.0,34,3,Low,Electronics,87.8,4
+C1292,Male,37,109.8,12,7,Low,Home & Kitchen,196.0,4
+C1293,Female,45,78.8,78,3,Medium,Beauty,207.25,4
+C1294,Male,28,36.6,92,5,High,Electronics,141.19,5
+C1295,Male,21,140.0,37,4,Low,Electronics,240.84,2
+C1296,Female,32,139.8,12,8,Medium,Beauty,154.86,3
+C1297,Female,23,122.0,79,8,High,Apparel,236.27,4
+C1298,Male,66,132.9,24,7,Low,Home & Kitchen,209.5,2
+C1299,Female,47,135.1,24,8,Low,Electronics,247.91,2
+C1300,Male,55,90.5,67,6,High,Sports & Outdoors,205.04,5
+C1301,Male,68,28.8,70,5,High,Beauty,109.76,5
+C1302,Female,19,37.7,79,3,High,Apparel,115.73,4
+C1303,Female,32,55.1,42,7,High,Beauty,127.57,3
+C1304,Female,28,45.8,50,6,Medium,Sports & Outdoors,116.63,4
+C1305,Female,25,140.2,5,8,Medium,Home & Kitchen,219.55,3
+C1306,Female,43,19.6,76,7,High,Sports & Outdoors,97.71,4
+C1307,Female,68,29.7,29,5,Medium,Beauty,73.67,2
+C1308,Male,62,74.8,73,6,Medium,Home & Kitchen,180.99,3
+C1309,Female,61,63.4,59,7,Low,Home & Kitchen,146.45,3
+C1310,Male,22,126.9,66,5,High,Electronics,244.82,4
+C1311,Male,23,113.9,26,5,Low,Sports & Outdoors,242.46,3
+C1312,Male,43,143.8,85,7,High,Apparel,291.21,5
+C1313,Male,21,80.0,67,2,High,Electronics,187.55,4
+C1314,Female,36,37.5,29,6,Low,Sports & Outdoors,93.08,3
+C1315,Female,37,117.9,75,5,High,Home & Kitchen,240.43,5
+C1316,Female,50,23.0,92,5,Medium,Beauty,140.82,5
+C1317,Male,37,54.4,50,6,Medium,Beauty,108.86,2
+C1318,Male,66,135.1,39,8,Low,Sports & Outdoors,179.89,5
+C1319,Male,29,72.3,13,6,Low,Electronics,145.61,2
+C1320,Male,64,15.9,30,4,Low,Home & Kitchen,62.11,3
+C1321,Female,18,135.2,34,6,Low,Electronics,266.63,2
+C1322,Female,43,25.7,17,7,Low,Apparel,51.9,2
+C1323,Female,31,65.0,58,4,Medium,Electronics,186.51,4
+C1324,Male,55,85.4,33,5,Low,Beauty,194.36,3
+C1325,Female,54,35.7,82,5,High,Sports & Outdoors,141.84,3
+C1326,Female,28,43.4,48,6,Medium,Apparel,127.83,4
+C1327,Female,53,128.2,79,8,High,Beauty,301.98,5
+C1328,Female,30,24.8,71,3,Medium,Beauty,101.32,4
+C1329,Male,60,16.3,88,4,High,Apparel,83.69,5
+C1330,Male,20,15.8,10,3,Low,Home & Kitchen,44.97,2
+C1331,Male,50,18.0,84,5,High,Home & Kitchen,113.73,5
+C1332,Female,23,103.4,89,6,Medium,Apparel,202.48,5
+C1333,Male,67,38.6,83,6,High,Apparel,126.77,5
+C1334,Male,27,20.0,70,4,High,Electronics,89.33,3
+C1335,Male,22,51.6,50,5,Medium,Sports & Outdoors,158.13,3
+C1336,Male,40,17.4,72,7,High,Apparel,103.72,3
+C1337,Female,27,86.0,72,5,Medium,Beauty,209.5,4
+C1338,Female,61,99.7,29,8,Low,Apparel,136.99,3
+C1339,Male,19,35.1,73,3,High,Home & Kitchen,62.23,5
+C1340,Male,30,20.3,34,5,Low,Apparel,66.25,3
+C1341,Female,57,24.6,74,6,High,Electronics,105.22,3
+C1342,Male,19,121.0,87,7,High,Electronics,275.59,4
+C1343,Male,37,100.7,80,7,High,Electronics,183.37,4
+C1344,Male,18,65.9,51,5,High,Electronics,151.35,4
+C1345,Male,54,42.8,56,8,High,Home & Kitchen,79.62,5
+C1346,Female,26,48.8,46,6,Medium,Beauty,98.98,4
+C1347,Female,34,43.8,53,5,Medium,Beauty,114.6,4
+C1348,Male,26,36.0,36,4,Medium,Electronics,105.07,4
+C1349,Male,28,73.6,20,7,Low,Apparel,126.23,4
+C1350,Female,32,60.2,57,4,High,Sports & Outdoors,128.34,4
+C1351,Female,41,35.3,19,4,Low,Electronics,77.32,4
+C1352,Female,55,24.0,85,8,High,Beauty,112.74,5
+C1353,Female,52,22.7,29,2,Medium,Home & Kitchen,67.14,4
+C1354,Male,47,37.7,9,5,Low,Home & Kitchen,59.4,2
+C1355,Male,48,67.0,50,6,Low,Home & Kitchen,143.72,5
+C1356,Female,66,65.2,58,7,Medium,Apparel,118.08,5
+C1357,Male,22,90.6,89,5,High,Electronics,210.21,5
+C1358,Female,61,35.7,8,2,Medium,Home & Kitchen,69.0,3
+C1359,Female,67,107.4,83,7,High,Apparel,166.38,5
+C1360,Female,31,31.6,19,6,Low,Apparel,62.61,3
+C1361,Male,70,121.7,81,8,High,Electronics,284.48,4
+C1362,Female,28,32.7,84,7,Medium,Electronics,139.12,5
+C1363,Male,26,15.1,80,3,High,Sports & Outdoors,111.85,4
+C1364,Female,51,24.6,93,4,High,Apparel,120.32,4
+C1365,Female,29,19.3,8,6,Low,Electronics,61.13,3
+C1366,Male,52,20.6,30,4,Low,Home & Kitchen,75.65,4
+C1367,Female,52,18.7,66,5,High,Beauty,82.82,5
+C1368,Female,18,25.0,27,2,Medium,Beauty,85.58,4
+C1369,Male,57,116.3,26,8,Low,Electronics,163.93,4
+C1370,Male,39,19.0,7,6,Low,Home & Kitchen,41.62,3
+C1371,Male,46,21.9,15,6,Low,Beauty,63.16,4
+C1372,Male,25,59.2,54,4,Medium,Electronics,146.64,3
+C1373,Male,28,19.3,85,4,High,Electronics,112.38,4
+C1374,Female,58,30.7,86,6,High,Electronics,130.62,5
+C1375,Male,54,24.5,83,4,High,Electronics,150.8,5
+C1376,Male,31,27.1,91,5,Medium,Electronics,168.72,4
+C1377,Female,47,122.7,77,4,High,Electronics,312.8,5
+C1378,Male,52,59.4,60,5,High,Beauty,194.87,5
+C1379,Female,38,23.3,81,5,High,Home & Kitchen,126.66,5
+C1380,Male,54,68.3,58,3,Medium,Electronics,121.27,3
+C1381,Male,22,68.8,47,5,Medium,Apparel,149.09,4
+C1382,Female,36,70.7,73,8,Medium,Home & Kitchen,138.03,4
+C1383,Female,31,121.9,33,7,Low,Sports & Outdoors,185.79,3
+C1384,Female,43,34.3,91,3,High,Home & Kitchen,187.28,5
+C1385,Female,21,103.3,14,6,Low,Beauty,188.64,2
+C1386,Female,42,72.3,95,7,High,Apparel,157.56,5
+C1387,Male,62,35.9,35,6,Medium,Beauty,83.73,4
+C1388,Male,59,34.2,87,6,Medium,Apparel,103.92,4
+C1389,Female,42,46.0,55,5,High,Apparel,90.99,4
+C1390,Female,35,71.8,93,7,Medium,Electronics,188.9,5
+C1391,Female,57,102.4,91,7,High,Apparel,234.95,5
+C1392,Male,25,118.9,94,7,High,Electronics,240.13,5
+C1393,Male,56,15.5,35,3,Low,Beauty,59.32,4
+C1394,Female,57,17.9,13,3,Low,Sports & Outdoors,41.37,2
+C1395,Male,31,134.8,71,6,High,Apparel,268.52,4
+C1396,Female,49,64.7,46,6,Medium,Sports & Outdoors,156.98,4
+C1397,Female,68,82.5,23,7,Low,Apparel,173.24,3
+C1398,Male,55,87.8,29,6,Low,Electronics,180.86,4
+C1399,Female,50,37.7,28,4,Low,Sports & Outdoors,95.61,4
+C1400,Female,40,45.1,54,2,High,Beauty,141.65,3
+C1401,Male,32,120.1,25,8,Low,Electronics,178.46,3
+C1402,Female,50,42.6,48,6,Low,Sports & Outdoors,106.79,4
+C1403,Female,42,29.2,74,6,High,Sports & Outdoors,103.93,5
+C1404,Female,34,87.2,87,6,High,Apparel,247.66,4
+C1405,Male,50,99.4,86,7,High,Electronics,229.65,5
+C1406,Female,64,23.7,92,7,High,Home & Kitchen,140.97,4
+C1407,Male,19,53.0,51,7,Low,Sports & Outdoors,96.14,3
+C1408,Male,31,141.3,72,7,High,Apparel,300.63,2
+C1409,Female,70,20.4,69,4,High,Beauty,119.21,5
+C1410,Male,57,31.7,36,8,Low,Sports & Outdoors,104.07,2
+C1411,Male,57,50.3,50,2,Medium,Home & Kitchen,115.64,3
+C1412,Female,68,94.5,13,6,Low,Home & Kitchen,128.17,3
+C1413,Female,56,38.7,13,7,Low,Home & Kitchen,71.11,3
+C1414,Female,68,16.0,27,8,Low,Apparel,46.44,3
+C1415,Female,23,57.4,49,2,Low,Electronics,123.01,3
+C1416,Male,23,22.1,27,5,Low,Electronics,62.79,3
+C1417,Male,20,103.9,92,5,High,Electronics,217.49,4
+C1418,Male,24,55.5,56,5,High,Beauty,119.63,4
+C1419,Female,68,88.2,78,8,High,Electronics,164.74,5
+C1420,Female,25,37.7,13,6,Medium,Beauty,73.52,4
+C1421,Female,59,37.2,35,6,Low,Home & Kitchen,96.53,3
+C1422,Female,69,106.7,30,7,Low,Apparel,209.26,2
+C1423,Male,32,74.3,6,3,Low,Electronics,161.53,1
+C1424,Female,64,27.7,34,6,Low,Beauty,93.3,2
+C1425,Male,46,17.1,17,6,Low,Apparel,46.97,5
+C1426,Female,50,45.6,59,3,Medium,Apparel,109.89,5
+C1427,Male,69,56.3,46,7,Medium,Electronics,113.11,3
+C1428,Female,47,134.5,70,5,High,Beauty,299.55,5
+C1429,Male,56,91.9,72,5,High,Sports & Outdoors,153.29,4
+C1430,Male,44,25.8,73,6,Medium,Electronics,99.95,4
+C1431,Male,53,17.7,76,5,High,Home & Kitchen,104.44,4
+C1432,Female,46,101.5,94,4,High,Sports & Outdoors,219.59,4
+C1433,Female,55,129.8,26,6,Low,Electronics,203.91,4
+C1434,Male,50,63.1,49,5,Low,Electronics,170.56,5
+C1435,Male,54,76.6,88,6,Medium,Apparel,208.87,5
+C1436,Female,44,98.5,8,6,Medium,Sports & Outdoors,150.24,3
+C1437,Male,50,121.2,27,8,Low,Electronics,217.94,3
+C1438,Female,21,26.5,36,4,Low,Apparel,73.93,3
+C1439,Female,39,37.8,24,4,Low,Home & Kitchen,84.49,4
+C1440,Male,19,106.0,92,5,High,Beauty,273.37,5
+C1441,Male,27,135.9,31,7,Low,Electronics,225.5,3
+C1442,Female,22,85.0,92,8,Medium,Apparel,221.83,5
+C1443,Male,27,83.3,22,4,Low,Apparel,157.39,2
+C1444,Male,50,16.6,22,8,Medium,Home & Kitchen,47.83,3
+C1445,Female,55,33.4,17,6,Low,Electronics,84.06,2
+C1446,Female,30,15.6,28,4,Low,Apparel,51.5,3
+C1447,Female,48,70.9,87,7,High,Home & Kitchen,175.44,5
+C1448,Female,64,135.3,27,8,Low,Sports & Outdoors,249.47,3
+C1449,Male,53,79.4,87,4,High,Apparel,159.48,5
+C1450,Male,62,38.8,16,4,Low,Sports & Outdoors,72.85,3
+C1451,Female,41,28.6,36,4,Low,Electronics,52.14,2
+C1452,Female,69,130.6,6,8,Low,Sports & Outdoors,224.34,3
+C1453,Male,32,86.6,84,5,High,Sports & Outdoors,185.89,5
+C1454,Female,46,17.7,23,6,Low,Electronics,61.49,3
+C1455,Male,25,32.6,37,4,Low,Electronics,86.38,3
+C1456,Female,22,32.2,83,5,High,Electronics,130.72,5
+C1457,Male,46,73.1,17,5,Low,Apparel,129.62,3
+C1458,Male,64,131.3,13,7,Low,Apparel,213.88,2
+C1459,Male,21,99.8,72,5,High,Home & Kitchen,252.93,5
+C1460,Male,29,38.9,92,5,Medium,Electronics,137.43,5
+C1461,Male,62,60.6,43,6,Low,Apparel,141.31,4
+C1462,Female,19,59.3,51,5,Low,Electronics,119.3,5
+C1463,Female,44,55.0,57,7,Medium,Home & Kitchen,126.65,3
+C1464,Female,48,62.7,55,5,High,Home & Kitchen,133.0,4
+C1465,Female,68,141.4,16,7,Low,Home & Kitchen,190.96,3
+C1466,Male,68,63.2,44,8,Medium,Apparel,130.42,4
+C1467,Male,53,86.2,34,8,Medium,Home & Kitchen,136.55,3
+C1468,Female,53,121.4,80,8,High,Home & Kitchen,252.55,3
+C1469,Male,43,16.8,29,4,Low,Apparel,62.08,4
+C1470,Female,60,81.3,70,7,Medium,Home & Kitchen,189.46,4
+C1471,Male,44,72.2,9,7,Medium,Home & Kitchen,125.69,2
+C1472,Female,22,119.1,67,7,High,Beauty,205.53,5
+C1473,Male,37,143.3,28,6,Low,Home & Kitchen,259.93,2
+C1474,Female,28,26.7,10,2,Low,Apparel,54.72,3
+C1475,Female,27,37.0,66,4,Medium,Apparel,97.29,4
+C1476,Female,57,23.2,35,6,Medium,Sports & Outdoors,85.87,2
+C1477,Male,55,103.9,14,6,Medium,Home & Kitchen,168.26,3
+C1478,Female,23,37.4,90,6,Medium,Beauty,177.25,5
+C1479,Female,25,107.3,38,6,Medium,Beauty,221.66,2
+C1480,Female,40,140.8,7,8,Low,Home & Kitchen,200.22,2
+C1481,Female,64,50.0,41,8,Medium,Home & Kitchen,147.38,3
+C1482,Female,43,113.6,83,8,High,Apparel,234.66,5
+C1483,Male,63,55.7,57,5,High,Sports & Outdoors,163.09,3
+C1484,Female,60,29.3,83,5,High,Electronics,120.22,4
+C1485,Female,29,23.3,73,4,Medium,Apparel,92.06,5
+C1486,Female,43,103.7,30,8,Medium,Apparel,150.02,3
+C1487,Male,30,144.8,89,5,Medium,Electronics,232.29,5
+C1488,Male,57,104.8,8,7,Low,Home & Kitchen,133.69,3
+C1489,Female,35,66.9,43,6,Medium,Apparel,148.56,4
+C1490,Female,42,32.4,22,3,Medium,Home & Kitchen,84.18,3
+C1491,Male,50,99.8,70,8,Medium,Home & Kitchen,228.58,5
+C1492,Female,64,145.0,34,8,Low,Beauty,272.16,4
+C1493,Male,57,49.4,49,7,High,Electronics,85.96,4
+C1494,Male,60,90.2,38,6,Low,Apparel,148.55,5
+C1495,Male,29,137.1,82,6,High,Electronics,380.46,5
+C1496,Male,61,77.9,91,5,High,Electronics,154.76,5
+C1497,Female,53,20.6,33,5,Low,Beauty,72.84,3
+C1498,Male,65,29.3,22,7,Low,Apparel,73.03,5
+C1499,Female,21,27.5,78,3,High,Apparel,111.94,4
+C1500,Female,22,36.0,30,2,Low,Beauty,113.18,3
